@@ -1,32 +1,34 @@
-Welcome to the arcprogress wiki!
+Welcome to the arcprogress wiki!<br>
+运行图如下：<br>
+![](https://github.com/a546530845/arcprogress/blob/master/app/1.png)
 1.布局使用
- <com.zxg.arcprogress.widget.ArcProgress
-        android:id="@+id/main_fgt_arc"
-        android:layout_width="185dp"
-        android:layout_height="185dp"
-        android:layout_centerHorizontal="true"
-        android:layout_gravity="center_horizontal"
-        android:layout_marginTop="15dp"
-        android:background="#60000000"
-        zxg:arc_finished_color="#ffffff"
-        zxg:arc_unfinished_color="#ffc9ba"
-        zxg:arc_max="100"
-        zxg:arc_progress="0"
-        zxg:arc_angle="270"
-        zxg:arc_inside_arc_stroke_width="2dip"
-        zxg:circle_outside_circle_stroke_width="1dip"
-        zxg:circle_stroke_color="#ffffff"
-        zxg:arc_text_color="#ffffff"
-        zxg:arc_text_size="30dip"
-        zxg:arc_bottom_text="可借额度(元)"
-        zxg:arc_bottom_text_size="12dip"
-        zxg:arc_bottom_text_color="#ffaabb"
-        zxg:two_marging_width="20dip"
-        zxg:point_marging_arc_width="3dip"
-        zxg:point_marging_text_width="3dip"
-        zxg:is_need_twopoint="true"
-        zxg:bottom_image="@mipmap/arcprogress_debt"
-        zxg:point_image="@mipmap/arcprogress_fgt_point"
+ <com.zxg.arcprogress.widget.ArcProgress<br>
+        android:id="@+id/main_fgt_arc"<br>
+        android:layout_width="185dp"<br>
+        android:layout_height="185dp"<br>
+        android:layout_centerHorizontal="true"<br>
+        android:layout_gravity="center_horizontal"<br>
+        android:layout_marginTop="15dp"<br>
+        android:background="#60000000"<br>
+        zxg:arc_finished_color="#ffffff"<br>
+        zxg:arc_unfinished_color="#ffc9ba"<br>
+        zxg:arc_max="100"<br>
+        zxg:arc_progress="0"<br>
+        zxg:arc_angle="270"<br>
+        zxg:arc_inside_arc_stroke_width="2dip"<br>
+        zxg:circle_outside_circle_stroke_width="1dip"<br>
+        zxg:circle_stroke_color="#ffffff"<br>
+        zxg:arc_text_color="#ffffff"<br>
+        zxg:arc_text_size="30dip"<br>
+        zxg:arc_bottom_text="可借额度(元)"<br>
+        zxg:arc_bottom_text_size="12dip"<br>
+        zxg:arc_bottom_text_color="#ffaabb"<br>
+        zxg:two_marging_width="20dip"<br>
+        zxg:point_marging_arc_width="3dip"<br>
+        zxg:point_marging_text_width="3dip"<br>
+        zxg:is_need_twopoint="true"<br>
+        zxg:bottom_image="@mipmap/arcprogress_debt"<br>
+        zxg:point_image="@mipmap/arcprogress_fgt_point"<br>
         />
 2.属性详解
 resources>
